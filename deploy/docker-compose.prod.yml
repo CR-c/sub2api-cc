@@ -1,0 +1,8 @@
+services:
+  sub2api:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: sub2api-local:latest
+    ports:
+      - "${BIND_HOST:-127.0.0.1}:${SERVER_PORT:-8081}:8080"
